@@ -1,4 +1,4 @@
-Three main problems found in the below code are:
+
 1st task
 
 In this task, we are observing 3 mistakes
